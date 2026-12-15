@@ -1,4 +1,4 @@
-# SAMPLE CALCULATOR APP
+# LOAN EMI CALCULATOR
 
 A simple React and Tailwind loan EMI calculator. Enter the loan amount, annual interest rate, and tenure to estimate the monthly EMI and total interest.
 
